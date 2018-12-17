@@ -35,3 +35,6 @@ Step 7) start the bot and create the oauth.json by following the webpage
 
 
 ## IRC
+
+for irc you must enable all the things u want running.
+
