@@ -65,4 +65,5 @@ please remove the comments if copying and pasting to the irc.json file
 
 comments are (// whatever behind this)
 
-the help for finding the password for twitch will exist shortly
+###twitch password generation can be found here
+[twitch password generator](https://twitchapps.com/tmi/)
