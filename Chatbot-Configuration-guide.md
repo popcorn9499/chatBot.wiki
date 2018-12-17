@@ -14,7 +14,7 @@ This is the part of the config for relaying messages around to relay the message
 
 basically to make a channel relayed you have to
 
-``
+```
 
 "thing2":{ //this is just a name to make a new section in the json config (may be used later)
         "From":{ //these define where messages come from
@@ -30,7 +30,7 @@ basically to make a channel relayed you have to
             "Module": "Site" //defines the module for the channel to come from by default. (for now always site)
         }
     }
-``
+```
 please remove the comments if copying and pasting to the chatbot.json file
 comments are (// whatever behind this)
 
