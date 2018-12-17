@@ -22,7 +22,6 @@ basically to make a channel relayed you have to
             "Service": "Youtube", //defines the server the channel and server r in
             "Server": "Youtube", //defines the server the channel and messages from from
             "Module": "Site" //defines the module for the channel to come from by default. (for now always site)
-            
         },
         "To":{ //where the messages go to
             "Channel": "test", //the channel messages go to
