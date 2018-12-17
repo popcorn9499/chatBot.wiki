@@ -12,6 +12,27 @@ the configs are located under `.\configs\chatbot\`
 This is the part of the config for relaying messages around to relay the messages between different channels defining where everything should go.
 
 
+basically to make a channel relayed you have to
+
+`
+"thing2":{ //this is just a name to make a new section in the json config (may be used later)
+        "From":{ //these define where messages come from
+            "Channel": "Youtube", //defines the channel to come from
+            "Service": "Youtube", //defines the server the channel and server r in
+            "Server": "Youtube", //defines the server the channel and messages from from
+            "Module": "Site" //defines the module for the channel to come from by default. (for now always site)
+            
+        },
+        "To":{ //where the messages go to
+            "Channel": "test", //the channel messages go to
+            "Service": "Discord", //the service messages go to (different sites avaliable
+            "Server": "Popicraft Network", //the server in said service messages go to
+            "Module": "Site" //defines the module for the channel to come from by default. (for now always site)
+        }
+    }
+`
+please remove the comments if copying and pasting to the chatbot.json file
+comments are (// whatever behind this)
 
 
 
