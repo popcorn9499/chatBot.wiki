@@ -4,7 +4,10 @@ To start off please configure the services you would like to use.
 first run main2.py at least once to generate all the configs
 
 ## Discord
+to enable discord first set the "Enabled" variable to `true` 
 
+please get a bot api token from https://discordapp.com/developers/applications
+then place the api token into `.\config\auth\discord.json` under the `Token` key
 
 
 ## Youtube
