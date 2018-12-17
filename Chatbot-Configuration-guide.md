@@ -1,4 +1,4 @@
-##Explaination
+## Explaination
 
 Chatbot is a module designed to relay messages from channels to other channels as specified.
 
@@ -7,7 +7,7 @@ Chatbot is a module designed to relay messages from channels to other channels a
 You have two parts to configure. Chatbot.json and chatbotIdentifier.json
 the configs are located under `.\configs\chatbot\`
 
-#chatbot.json
+### chatbot.json
 
 This is the part of the config for relaying messages around to relay the messages between different channels defining where everything should go.
 
@@ -33,6 +33,11 @@ basically to make a channel relayed you have to
 ```
 please remove the comments if copying and pasting to the chatbot.json file
 comments are (// whatever behind this)
+
+You can have multiple channels just by following the json format and making more of the same thing just with a different key
+
+
+### chatbotIdentifier.json
 
 
 
