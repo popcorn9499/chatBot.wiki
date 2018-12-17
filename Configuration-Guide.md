@@ -27,6 +27,7 @@ Step 5) give it a name
 
 step 6) download the client secrets and copy the client_secrets.json oauth to the folder `.\config\auth`
 
+Step 7) start the bot and create the oauth.json by following the webpage
 
 
 
