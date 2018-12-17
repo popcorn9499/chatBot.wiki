@@ -38,3 +38,31 @@ Step 7) start the bot and create the oauth.json by following the webpage
 
 for irc you must enable all the things u want running.
 
+the irc config is in
+
+`.\config\auth\irc.json`
+
+You must first add a irc server in the servers list.
+
+basically follow this and go on.
+
+`
+        "irc.chat.twitch.tv": { //server key
+            "Channel": { //list of channels to connect to
+                "#popcorn9499": { //channel (most irc channels have the '#' before the channel name
+                    "Enabled": false //this has to be true for the bot to connect to the channel
+                }
+            },
+            "Commands": {}, //this does nothing
+            "Enabled": false, //this enables or disables the entire server
+            "Nickname": "popcorn9499",
+            "Password": "", //this is for the password
+            "Port": "6667" //this is semi obvious
+        }
+`
+
+please remove the comments if copying and pasting to the irc.json file
+
+comments are (// whatever behind this)
+
+the help for finding the password for twitch will exist shortly
