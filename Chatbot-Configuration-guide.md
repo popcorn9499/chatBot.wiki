@@ -15,6 +15,7 @@ This is the part of the config for relaying messages around to relay the message
 basically to make a channel relayed you have to
 
 `
+
 "thing2":{ //this is just a name to make a new section in the json config (may be used later)
         "From":{ //these define where messages come from
             "Channel": "Youtube", //defines the channel to come from
