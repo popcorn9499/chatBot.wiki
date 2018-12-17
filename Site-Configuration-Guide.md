@@ -46,7 +46,7 @@ You must first add a irc server in the servers list.
 
 basically follow this and go on.
 
-`
+```
         "irc.chat.twitch.tv": { //server key
             "Channel": { //list of channels to connect to
                 "#popcorn9499": { //channel (most irc channels have the '#' before the channel name
@@ -59,7 +59,7 @@ basically follow this and go on.
             "Password": "", //this is for the password
             "Port": "6667" //this is semi obvious
         }
-`
+```
 
 please remove the comments if copying and pasting to the irc.json file
 
