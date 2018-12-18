@@ -11,7 +11,7 @@ the configs are located under `.\configs\chatbot\`
 
 ### Channels (for predefined ones for example youtube)
 
-Youtubes predefined channel is "Youtube"
+Youtubes predefined channel is `Youtube`
 
 Any other service should have channels that are similar to what is defined in the service.
 
