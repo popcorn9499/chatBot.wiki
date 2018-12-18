@@ -9,11 +9,27 @@ the configs are located under `.\configs\chatbot\`
 
 ## Servers and sites that are predefined
 
-### Servers
+### Channels (for predefined ones for example youtube)
+
+Youtubes predefined channel is "Youtube"
+
+Any other service should have channels that are similar to what is defined in the service.
+
+
+### Servers (for predefined ones for example youtube)
+
+Servers unless otherwise specified should be known by what it is called in the service. 
+
+Youtube however you only have one setting `Youtube`
 
 
 ### Services
 
+Services will be as follows
+
+`Youtube`
+`Discord`
+`irc`
 
 
 ## Config setup guide
