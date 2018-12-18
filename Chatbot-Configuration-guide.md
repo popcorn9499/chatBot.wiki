@@ -2,18 +2,21 @@
 
 Chatbot is a module designed to relay messages from channels to other channels as specified.
 
-###Configuration
+### Configuration
 
 You have two parts to configure. Chatbot.json and chatbotIdentifier.json
 the configs are located under `.\configs\chatbot\`
 
 ## Servers and sites that are predefined
 
-###Servers
+### Servers
+
+
+### Services
 
 
 
-##Config setup guide
+## Config setup guide
 
 ### chatbot.json
 
