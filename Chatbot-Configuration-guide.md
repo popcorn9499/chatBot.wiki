@@ -7,6 +7,14 @@ Chatbot is a module designed to relay messages from channels to other channels a
 You have two parts to configure. Chatbot.json and chatbotIdentifier.json
 the configs are located under `.\configs\chatbot\`
 
+## Servers and sites that are predefined
+
+###Servers
+
+
+
+##Config setup guide
+
 ### chatbot.json
 
 This is the part of the config for relaying messages around to relay the messages between different channels defining where everything should go.
@@ -16,7 +24,7 @@ basically to make a channel relayed you have to
 
 ```
 
-"thing2":{ //this is just a name to make a new section in the json config (may be used later)
+    "thing2":{ //this is just a name to make a new section in the json config (may be used later)
         "From":{ //these define where messages come from
             "Channel": "Youtube", //defines the channel to come from
             "Service": "Youtube", //defines the server the channel and server r in
@@ -39,5 +47,31 @@ You can have multiple channels just by following the json format and making more
 
 ### chatbotIdentifier.json
 
+The identifier brings a new formatting tool that can be used
+
+`%serviceIcon%` which is effectively just a smaller description to show what service it is without long tags.
+
+it can be used in ChatFormatting
+
+to configure this identifier its quite simple. and subject to change in the future.
+
+```
+    "1": { //this is just a name to make a new section in the json config (may be used later)
+        "To":{ //the details the message is going to
+          "Channel": "test2", //channel the message is going to
+          "Service": "Discord", //service the message is going to
+          "Server": "Popicraft Network" //server the message is going to
+        },
+        "From":{ //details for where the message is coming from
+          "Channel": "Youtube", //channel the message is coming from
+          "Service": "Youtube", //service the message is coming from
+           "Server": "Youtube" //server the message is coming from
+        },
+        "Format": "[T]" //the service icon you choose
+    }
+```
+
+please remove the comments if copying and pasting to the chatbotIdentifier.json file
+comments are (// whatever behind this)
 
 
