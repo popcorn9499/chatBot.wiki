@@ -56,7 +56,9 @@ basically to make a channel relayed you have to
             "Server": "Popicraft Network", //the server in said service messages go to
             "Module": "Site" //defines the module for the channel to come from by default. (for now always site)
         },
-        "Format": "[Some Identifier Tag]"
+        ,
+        "Formatting": "%serviceIcon% %authorName%: %message%", //the way the message gets formatted going to stuff like youtube
+        "Identifier": "[some tag]" //the service icon you choose
     }
 ```
 please remove the comments if copying and pasting to the chatbot.json file
@@ -88,7 +90,6 @@ You can have multiple channels just by following the json format and making more
           "Service": "Youtube", //service the message is coming from
            "Server": "Youtube" //server the message is coming from
         },
-        "Formatting": "%serviceIcon% %authorName%: %message%", //the way the message gets formatted going to stuff like youtube
         "Identifier": "[T]" //the service icon you choose
     }
 ```
