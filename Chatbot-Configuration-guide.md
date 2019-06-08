@@ -88,7 +88,8 @@ You can have multiple channels just by following the json format and making more
           "Service": "Youtube", //service the message is coming from
            "Server": "Youtube" //server the message is coming from
         },
-        "Format": "[T]" //the service icon you choose
+        "Formatting": "%serviceIcon% %authorName%: %message%", //the way the message gets formatted going to stuff like youtube
+        "Identifier": "[T]" //the service icon you choose
     }
 ```
 
