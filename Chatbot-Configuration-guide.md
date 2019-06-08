@@ -73,7 +73,7 @@ You can have multiple channels just by following the json format and making more
 
 it can be used in ChatFormatting
 
-to configure this identifier its quite simple. and subject to change in the future.
+to configure this identifier its quite simple. and subject to change in the future.!!
 
 ```
     "1": { //this is just a name to make a new section in the json config (may be used later)
@@ -92,4 +92,4 @@ to configure this identifier its quite simple. and subject to change in the futu
 ```
 
 please remove the comments if copying and pasting to the chatbotIdentifier.json file
-comments are (// whatever behind this)~~
+comments are (// whatever behind this)
