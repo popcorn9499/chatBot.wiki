@@ -64,10 +64,10 @@ comments are (// whatever behind this)
 You can have multiple channels just by following the json format and making more of the same thing just with a different key
 
 ***
-~~
+
 ### chatbotIdentifier.json
 
-The identifier brings a new formatting tool that can be used
+~~The identifier brings a new formatting tool that can be used
 
 `%serviceIcon%` which is effectively just a smaller description to show what service it is without long tags.
 
@@ -92,6 +92,4 @@ to configure this identifier its quite simple. and subject to change in the futu
 ```
 
 please remove the comments if copying and pasting to the chatbotIdentifier.json file
-comments are (// whatever behind this)
-
-~~
+comments are (// whatever behind this)~~
