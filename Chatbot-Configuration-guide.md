@@ -4,7 +4,7 @@ Chatbot is a module designed to relay messages from channels to other channels a
 
 ### Configuration
 
-You have two parts to configure. Chatbot.json and chatbotIdentifier.json
+You have two parts to configure. Chatbot.json ~~and chatbotIdentifier.json~~
 the configs are located under `.\configs\chatbot\`
 
 ## Servers and sites that are predefined
@@ -36,7 +36,7 @@ Services will be as follows
 
 ### chatbot.json
 
-This is the part of the config for relaying messages around to relay the messages between different channels defining where everything should go.
+This is the part of the config for relaying messages around to relay the messages between different channels defining where everything should go. This config now also handles the Service Identifier. 
 
 
 basically to make a channel relayed you have to
@@ -55,7 +55,8 @@ basically to make a channel relayed you have to
             "Service": "Discord", //the service messages go to (different sites avaliable
             "Server": "Popicraft Network", //the server in said service messages go to
             "Module": "Site" //defines the module for the channel to come from by default. (for now always site)
-        }
+        },
+        "Format": "[Some Identifier Tag]"
     }
 ```
 please remove the comments if copying and pasting to the chatbot.json file
@@ -65,15 +66,15 @@ You can have multiple channels just by following the json format and making more
 
 ***
 
-### chatbotIdentifier.json
+### <s>chatbotIdentifier.json
 
-~~The identifier brings a new formatting tool that can be used
+<s>The identifier brings a new formatting tool that can be used
 
-`%serviceIcon%` which is effectively just a smaller description to show what service it is without long tags.
+<s>`%serviceIcon%` which is effectively just a smaller description to show what service it is without long tags.
 
-it can be used in ChatFormatting
+<s>it can be used in ChatFormatting
 
-to configure this identifier its quite simple. and subject to change in the future.~~
+<s>to configure this identifier its quite simple. and subject to change in the future.
 
 ```
     "1": { //this is just a name to make a new section in the json config (may be used later)
@@ -91,5 +92,5 @@ to configure this identifier its quite simple. and subject to change in the futu
     }
 ```
 
-please remove the comments if copying and pasting to the chatbotIdentifier.json file
-comments are (// whatever behind this)
+<s>please remove the comments if copying and pasting to the chatbotIdentifier.json file
+<s>comments are (// whatever behind this)
